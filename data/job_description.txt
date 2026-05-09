@@ -1,0 +1,38 @@
+Software Engineer Job Description
+
+We are seeking a talented Software Engineer with experience in scalable application development, backend systems, cloud integration, and full stack development.
+
+Required Skills:
+- Java
+- Python
+- SQL
+- REST API
+- Backend Development
+- Full Stack Development
+- GitHub
+- Cloud Computing
+- Docker
+- Problem Solving
+- Agile Methodology
+- Database Optimization
+- Software Testing
+- API Integration
+
+Responsibilities:
+- Design and develop scalable software applications
+- Build backend systems and REST APIs
+- Optimize application performance and scalability
+- Collaborate with cross-functional development teams
+- Implement cloud-based solutions
+- Perform debugging, testing, and deployment
+- Improve system efficiency and software reliability
+- Work on full stack web applications
+
+Preferred Qualifications:
+- Experience with healthcare management systems
+- Knowledge of automation and deployment tools
+- Understanding of scalable architecture
+- Strong communication and teamwork skills
+
+Experience:
+- 2+ years of software engineering or full stack development experience preferred.

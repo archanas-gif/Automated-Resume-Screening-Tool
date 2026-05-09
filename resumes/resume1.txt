@@ -1,0 +1,15 @@
+John Doe
+
+Python Developer
+
+Skills:
+Python
+Machine Learning
+SQL
+Pandas
+NumPy
+FastAPI
+Data Analysis
+
+Experience:
+2 years experience in Python development and machine learning.
